@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Abhinav Shrimali
+# Hi, I'm Abhinav 
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&center=true&vCenter=true&width=650&lines=Backend+%26+Full+Stack+Developer;Generative+AI+Engineer;Building+Agentic+AI+Systems;Designing+Reliable+Backend+Systems" alt="Typing SVG" />
 
