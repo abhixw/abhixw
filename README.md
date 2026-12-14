@@ -109,7 +109,6 @@ I enjoy building practical applications that combine reliable backend engineerin
 
 ## Open Source
 
-Started contributing to <a href="https://github.com/zulip/zulip"><strong>Zulip</strong></a>, exploring its Python codebase, understanding its architecture, and participating in collaborative development.
 
 Started contributing to [**Zulip**](https://github.com/zulip/zulip), exploring its Python codebase, understanding project architecture, and engaging with maintainers.
 
