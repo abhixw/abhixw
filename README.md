@@ -111,9 +111,11 @@ I enjoy building practical applications that combine reliable backend engineerin
 
 Started contributing to <a href="https://github.com/zulip/zulip"><strong>Zulip</strong></a>, exploring its Python codebase, understanding its architecture, and participating in collaborative development.
 
-- Exploring issues and identifying areas for improvement.
-- Learning open-source contribution workflows and code review practices.
-- Working towards meaningful contributions to real-world software projects.
+Started contributing to [**Zulip**](https://github.com/zulip/zulip), exploring its Python codebase, understanding project architecture, and engaging with maintainers.
+
+- Investigating existing issues and verifying potential areas for improvement.
+- Collaborating with maintainers to identify already-resolved issues and avoid duplicate work.
+- Learning open-source contribution workflows, issue triaging, and code review practices.
 
 ---
 
