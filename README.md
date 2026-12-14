@@ -122,7 +122,7 @@ Started contributing to [**Zulip**](https://github.com/zulip/zulip), exploring i
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=abhixw&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight"
+    src="https://github-readme-stats.vercel.app/api?username=abhixw&show_icons=true&theme=tokyonight"
     alt="Abhinav's GitHub Stats"
   />
 </p>
