@@ -120,8 +120,11 @@ Started contributing to <a href="https://github.com/zulip/zulip"><strong>Zulip</
 ## GitHub Activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=abhixw&show_icons=true&count_private=true&include_all_commits=true&hide_border=true" alt="GitHub Stats" />
-  <img height="165" src="https://streak-stats.demolab.com?user=abhixw&hide_border=true" alt="GitHub Streak" />
+  <img src="https://ghchart.rshah.org/409BA5/abhixw" alt="Abhinav's GitHub Contribution Graph" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=abhixw&theme=default&hide_border=true" alt="GitHub Contribution Streak" />
 </p>
 
 <p align="center">
