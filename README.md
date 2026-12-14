@@ -121,7 +121,10 @@ Started contributing to [**Zulip**](https://github.com/zulip/zulip), exploring i
 ## GitHub Activity
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/409BA5/abhixw" alt="Abhinav's GitHub Contribution Graph" width="100%" />
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=abhixw&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight"
+    alt="Abhinav's GitHub Stats"
+  />
 </p>
 
 <p align="center">
